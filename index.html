@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreshKit - Bữa ngon tại gia chuẩn 5 sao</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3 { font-family: 'Poppins', sans-serif; }
+        .modal-overlay { transition: opacity 0.3s ease; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <header class="bg-white/90 backdrop-blur-md shadow-sm sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex items-center justify-between">
+            <div class="text-3xl font-bold text-emerald-600 tracking-tight">FreshKit</div>
+            <div class="hidden md:flex space-x-8 font-medium text-gray-600">
+                <a href="#menu" class="hover:text-emerald-600 transition">Thực đơn</a>
+                <a href="#how-it-works" class="hover:text-emerald-600 transition">Cách hoạt động</a>
+                <a href="#about" class="hover:text-emerald-600 transition">Về chúng tôi</a>
+            </div>
+            <button onclick="openCheckoutModal()" class="bg-emerald-600 text-white px-6 py-2.5 rounded-full font-semibold hover:bg-emerald-700 transition shadow-lg shadow-emerald-200">Đặt Ngay</button>
+        </nav>
+    </header>
+
+    <section class="relative bg-emerald-50 py-24 overflow-hidden">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-10 md:mb-0 relative z-10">
+                <h1 class="text-5xl md:text-6xl font-bold leading-tight mb-6">Nấu ăn chuẩn vị <br><span class="text-emerald-600">tại gia chỉ trong 20 phút</span></h1>
+                <p class="text-lg text-gray-600 mb-8 max-w-lg leading-relaxed">Chúng tôi cung cấp nguyên liệu tươi sạch, được sơ chế kỹ càng và chia khẩu phần hoàn hảo. Bạn không cần đi chợ, không cần chuẩn bị – chỉ việc mở hộp và nấu ăn như một đầu bếp chuyên nghiệp.</p>
+                <div class="flex space-x-4">
+                    <a href="#menu" class="bg-emerald-600 text-white px-8 py-4 rounded-xl font-semibold shadow-xl shadow-emerald-200 hover:bg-emerald-700 transition">Xem thực đơn tuần này</a>
+                </div>
+            </div>
+            <div class="md:w-1/2 relative">
+                <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Fresh Meal" class="rounded-3xl shadow-2xl w-full object-cover">
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2">
+                    <h2 class="text-4xl font-bold mb-6">Về chúng tôi</h2>
+                    <p class="text-gray-600 text-lg leading-relaxed mb-6">FreshKit ra đời với sứ mệnh mang đến những bữa ăn chuẩn vị nhà hàng 5 sao ngay tại căn bếp của bạn. Chúng tôi tuyển chọn những nguyên liệu tươi ngon nhất từ các nông trại địa phương, sơ chế và đóng gói tỉ mỉ để bạn tiết kiệm thời gian mà vẫn đảm bảo dinh dưỡng.</p>
+                    <p class="text-gray-600 text-lg leading-relaxed">Chúng tôi tin rằng bữa cơm gia đình là nơi gắn kết tình cảm, và FreshKit sẽ đồng hành cùng bạn để những khoảnh khắc ấy trở nên trọn vẹn hơn.</p>
+                </div>
+                <div class="md:w-1/2">
+                    <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=800&q=80" alt="About FreshKit" class="rounded-3xl shadow-xl w-full h-auto object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="py-24 container mx-auto px-6">
+        <div class="text-center mb-16">
+            <h2 class="text-4xl font-bold mb-4">Thực đơn đậm đà bản sắc Việt</h2>
+            <p class="text-gray-500 text-lg">Mỗi phần ăn được thiết kế bởi chuyên gia dinh dưỡng, đảm bảo tiêu chuẩn nhà hàng 5 sao.</p>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-white rounded-3xl shadow-lg overflow-hidden hover:shadow-2xl transition border border-gray-100 group">
+                <div class="h-56 overflow-hidden">
+                    <img src="https://lh3.googleusercontent.com/d/1qK5rAgWW_kPbSr479l1BkHn9_OC9NzRq" alt="Thịt Kho Tàu" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-500">
+                </div>
+                <div class="p-6">
+                    <div class="flex justify-between items-center mb-2">
+                        <h3 class="text-xl font-bold">Thịt Kho Tàu</h3>
+                        <span class="text-emerald-600 font-bold bg-emerald-50 px-3 py-1 rounded-full text-sm">95k</span>
+                    </div>
+                    <p class="text-gray-600 mb-4 text-sm leading-relaxed">Thịt ba chỉ tươi ngon, kho mềm tan cùng trứng và nước dừa tươi.</p>
+                    <button onclick="openModal('thit-kho')" class="w-full py-3 border-2 border-emerald-600 text-emerald-600 rounded-xl hover:bg-emerald-600 hover:text-white transition font-medium">Xem chi tiết</button>
+                </div>
+            </div>
+            <div class="bg-white rounded-3xl shadow-lg overflow-hidden hover:shadow-2xl transition border border-gray-100 group">
+                <div class="h-56 overflow-hidden">
+                    <img src="https://lh3.googleusercontent.com/d/1v0a_VOnFrvE2ey_eQdIz2QUKDCQgDQVl" alt="Lẩu Cua Đồng" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-500">
+                </div>
+                <div class="p-6">
+                    <div class="flex justify-between items-center mb-2">
+                        <h3 class="text-xl font-bold">Lẩu Cua Đồng</h3>
+                        <span class="text-emerald-600 font-bold bg-emerald-50 px-3 py-1 rounded-full text-sm">249k</span>
+                    </div>
+                    <p class="text-gray-600 mb-4 text-sm leading-relaxed">Nước dùng thanh ngọt từ cua đồng nguyên chất, rau đồng, đậu phụ.</p>
+                    <button onclick="openModal('lau-cua')" class="w-full py-3 border-2 border-emerald-600 text-emerald-600 rounded-xl hover:bg-emerald-600 hover:text-white transition font-medium">Xem chi tiết</button>
+                </div>
+            </div>
+            <div class="bg-white rounded-3xl shadow-lg overflow-hidden hover:shadow-2xl transition border border-gray-100 group">
+                <div class="h-56 overflow-hidden">
+                    <img src="https://lh3.googleusercontent.com/d/1N7jHU1GFA4UpgBM-vg5RQxp71ruItcn2" alt="Bún Bò Huế" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-500">
+                </div>
+                <div class="p-6">
+                    <div class="flex justify-between items-center mb-2">
+                        <h3 class="text-xl font-bold">Bún Bò Huế</h3>
+                        <span class="text-emerald-600 font-bold bg-emerald-50 px-3 py-1 rounded-full text-sm">85k</span>
+                    </div>
+                    <p class="text-gray-600 mb-4 text-sm leading-relaxed">Nước lèo đậm đà mắm ruốc, bắp bò, giò heo và chả cua chuẩn vị.</p>
+                    <button onclick="openModal('bun-bo')" class="w-full py-3 border-2 border-emerald-600 text-emerald-600 rounded-xl hover:bg-emerald-600 hover:text-white transition font-medium">Xem chi tiết</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="how-it-works" class="py-24 bg-gray-900 text-white">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold mb-20">Quy trình 3 bước đơn giản</h2>
+            <div class="grid md:grid-cols-3 gap-10">
+                <div class="bg-white/5 p-8 rounded-3xl hover:bg-emerald-900/30 transition duration-500 border border-white/10">
+                    <div class="w-20 h-20 bg-emerald-600 rounded-2xl flex items-center justify-center text-3xl font-bold mb-8 mx-auto shadow-lg shadow-emerald-600/20">01</div>
+                    <h3 class="text-2xl font-semibold mb-4">Chọn thực đơn</h3>
+                    <p class="text-gray-400">Khám phá thực đơn phong phú và lựa chọn món ăn ưng ý nhất cho gia đình bạn.</p>
+                </div>
+                <div class="bg-white/5 p-8 rounded-3xl hover:bg-emerald-900/30 transition duration-500 border border-white/10">
+                    <div class="w-20 h-20 bg-emerald-600 rounded-2xl flex items-center justify-center text-3xl font-bold mb-8 mx-auto shadow-lg shadow-emerald-600/20">02</div>
+                    <h3 class="text-2xl font-semibold mb-4">Giao hàng tận nơi</h3>
+                    <p class="text-gray-400">Chúng tôi giao nguyên liệu tươi sạch, đã sơ chế, đến tận cửa nhà bạn chỉ trong chớp mắt.</p>
+                </div>
+                <div class="bg-white/5 p-8 rounded-3xl hover:bg-emerald-900/30 transition duration-500 border border-white/10">
+                    <div class="w-20 h-20 bg-emerald-600 rounded-2xl flex items-center justify-center text-3xl font-bold mb-8 mx-auto shadow-lg shadow-emerald-600/20">03</div>
+                    <h3 class="text-2xl font-semibold mb-4">Nấu ăn chuẩn vị</h3>
+                    <p class="text-gray-400">Chỉ cần 20 phút làm theo hướng dẫn, bạn sẽ có ngay bữa cơm 5 sao tại nhà.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-950 text-gray-400 py-12">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2026 FreshKit - Bữa Ngon Tại Gia. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <div id="modal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4 modal-overlay">
+        <div class="absolute inset-0 bg-black/50 backdrop-blur-sm" onclick="closeModal()"></div>
+        <div class="bg-white rounded-3xl shadow-2xl max-w-lg w-full p-8 relative z-10 animate-in fade-in zoom-in duration-300">
+            <button onclick="closeModal()" class="absolute top-4 right-4 text-gray-400 hover:text-gray-600 text-2xl">&times;</button>
+            <h2 id="modal-title" class="text-2xl font-bold mb-4 text-emerald-600"></h2>
+            <div id="modal-content" class="space-y-4">
+                <p class="font-semibold text-gray-700">Thành phần nguyên liệu:</p>
+                <ul id="modal-ingredients" class="list-disc pl-5 text-gray-600 text-sm"></ul>
+                <p class="font-semibold text-gray-700">Thời gian chế biến:</p>
+                <p id="modal-time" class="text-gray-600 text-sm"></p>
+            </div>
+            <button onclick="orderDish()" class="w-full mt-6 bg-emerald-600 text-white py-3 rounded-xl font-semibold hover:bg-emerald-700 transition">Đặt món này</button>
+        </div>
+    </div>
+
+    <div id="checkout-modal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4 modal-overlay">
+        <div class="absolute inset-0 bg-black/50 backdrop-blur-sm" onclick="closeCheckoutModal()"></div>
+        <div class="bg-white rounded-3xl shadow-2xl max-w-lg w-full p-8 relative z-10 animate-in fade-in zoom-in duration-300">
+            <h2 class="text-2xl font-bold mb-6 text-emerald-600">Thông tin đặt hàng</h2>
+            <form id="checkout-form" class="space-y-4">
+                <div>
+                    <label class="block text-sm font-medium text-gray-700">Họ và tên</label>
+                    <input type="text" required class="w-full mt-1 p-3 border border-gray-300 rounded-xl focus:ring-emerald-500 focus:border-emerald-500 outline-none">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700">Số điện thoại</label>
+                    <input type="tel" required class="w-full mt-1 p-3 border border-gray-300 rounded-xl focus:ring-emerald-500 focus:border-emerald-500 outline-none">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700">Địa chỉ giao hàng</label>
+                    <textarea required rows="3" class="w-full mt-1 p-3 border border-gray-300 rounded-xl focus:ring-emerald-500 focus:border-emerald-500 outline-none"></textarea>
+                </div>
+                <button type="submit" class="w-full bg-emerald-600 text-white py-3 rounded-xl font-semibold hover:bg-emerald-700 transition">Xác nhận đặt hàng</button>
+            </form>
+            <div id="success-msg" class="hidden mt-4 p-4 bg-emerald-100 text-emerald-800 rounded-xl text-center font-semibold">
+                Đơn hàng đã được ghi nhận! Chúng tôi sẽ sớm liên hệ với bạn.
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const dishData = {
+            'thit-kho': {
+                title: 'Thịt Kho Tàu',
+                ingredients: ['500g thịt ba chỉ tươi', '3 quả trứng vịt luộc', '500ml nước dừa tươi', 'Nước mắm, gia vị'],
+                time: '20 phút'
+            },
+            'lau-cua': {
+                title: 'Lẩu Cua Đồng',
+                ingredients: ['Cua đồng xay nguyên chất', 'Đậu phụ, cà chua', 'Thịt bò, rau nhúng lẩu', 'Gia vị đặc trưng'],
+                time: '15 phút'
+            },
+            'bun-bo': {
+                title: 'Bún Bò Huế',
+                ingredients: ['Bắp bò, giò heo', 'Chả cua đặc sản', 'Bún tươi, rau sống', 'Gia vị mắm ruốc Huế'],
+                time: '25 phút'
+            }
+        };
+
+        let currentDish = '';
+
+        function openModal(id) {
+            currentDish = id;
+            const data = dishData[id];
+            document.getElementById('modal-title').innerText = data.title;
+            const ingredientList = document.getElementById('modal-ingredients');
+            ingredientList.innerHTML = '';
+            data.ingredients.forEach(item => {
+                const li = document.createElement('li');
+                li.innerText = item;
+                ingredientList.appendChild(li);
+            });
+            document.getElementById('modal-time').innerText = data.time;
+            document.getElementById('modal').classList.remove('hidden');
+        }
+
+        function closeModal() {
+            document.getElementById('modal').classList.add('hidden');
+        }
+
+        function openCheckoutModal() {
+            document.getElementById('checkout-modal').classList.remove('hidden');
+            document.getElementById('success-msg').classList.add('hidden');
+            document.getElementById('checkout-form').reset();
+        }
+
+        function closeCheckoutModal() {
+            document.getElementById('checkout-modal').classList.add('hidden');
+        }
+
+        function orderDish() {
+            closeModal();
+            openCheckoutModal();
+        }
+
+        document.getElementById('checkout-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            this.classList.add('hidden');
+            document.getElementById('success-msg').classList.remove('hidden');
+            setTimeout(() => {
+                closeCheckoutModal();
+                this.classList.remove('hidden');
+            }, 3000);
+        });
+    </script>
+</body>
+</html>
